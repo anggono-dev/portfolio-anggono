@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio Anggono</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(to right, #eef5ff, #ffffff);
+      color: #333;
+    }
+
+    header {
+      text-align: center;
+      padding: 50px 20px;
+      background: linear-gradient(135deg, #0d6efd, #4dabf7);
+      color: white;
+    }
+    header h1 { font-size: 32px; }
+    header p { font-size: 14px; }
+
+    /* NAV */
+    nav {
+      display:flex;
+      justify-content:center;
+      gap:20px;
+      background:white;
+      padding:12px;
+      position:sticky;
+      top:0;
+      box-shadow:0 2px 10px rgba(0,0,0,0.1);
+      z-index:1000;
+      flex-wrap: wrap;
+    }
+    nav a {
+      text-decoration:none;
+      color:#0d6efd;
+      font-weight:600;
+      font-size:14px;
+    }
+
+    section {
+      padding:40px 15px;
+      max-width:1000px;
+      margin:auto;
+    }
+
+    .card {
+      background:white;
+      padding:20px;
+      border-radius:12px;
+      margin-bottom:20px;
+      box-shadow:0 5px 15px rgba(0,0,0,0.08);
+      transition:0.3s;
+    }
+    .card:hover { transform: translateY(-3px); }
+
+    h2 { margin-bottom:10px; color:#0d6efd; font-size:22px; }
+    h3 { font-size:16px; margin-top:10px; }
+
+    .grid {
+      display:grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px,1fr));
+      gap:10px;
+    }
+
+    footer {
+      text-align:center;
+      padding:15px;
+      background:#0d6efd;
+      color:white;
+      font-size:14px;
+    }
+
+    /* ANIMATION */
+    .fade {
+      opacity:0;
+      transform:translateY(20px);
+      transition: all 0.6s ease;
+    }
+    .fade.show {
+      opacity:1;
+      transform:translateY(0);
+    }
+
+    /* RESPONSIVE FIX */
+    @media (max-width: 768px) {
+      header h1 { font-size: 24px; }
+      header p { font-size: 13px; }
+
+      nav {
+        gap:10px;
+      }
+
+      nav a {
+        font-size:12px;
+      }
+
+      section {
+        padding:30px 10px;
+      }
+
+      .card {
+        padding:15px;
+      }
+
+      h2 { font-size:18px; }
+      h3 { font-size:14px; }
+    }
+
+    @media (max-width: 480px) {
+      header {
+        padding:40px 10px;
+      }
+
+      nav {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      nav a {
+        padding:5px 0;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Anggono Prio Kusumo Manafe</h1>
+  <p>Web Developer | Fresh Graduate RPL</p>
+</header>
+
+<nav>
+  <a href="#about">Tentang</a>
+  <a href="#experience">Pengalaman</a>
+  <a href="#skills">Skill</a>
+  <a href="#projects">Project</a>
+  <a href="#contact">Kontak</a>
+</nav>
+
+<section id="about" class="fade">
+  <div class="card">
+    <h2>Tentang Saya</h2>
+    <p>Saya adalah lulusan SMK jurusan Rekayasa Perangkat Lunak yang memiliki minat di bidang teknologi dan pengembangan aplikasi. Saya siap berkembang dan belajar hal baru di dunia kerja.</p>
+  </div>
+</section>
+
+<section id="experience" class="fade">
+  <div class="card">
+    <h2>Pengalaman</h2>
+
+    <h3>☕ Waiter - Terrace Cafe</h3>
+    <p><b>2023 - 2024 (1 Tahun)</b></p>
+    <p>Melayani pelanggan, mencatat pesanan, menjaga kebersihan, dan bekerja dalam tim cepat. Mengasah komunikasi dan tanggung jawab.</p>
+
+    <h3>💻 PKL - Diskominfo</h3>
+    <p><b>01 Juli 2025 - 30 November 2025 (6 Bulan)</b></p>
+    <p>Instalasi jaringan, maintenance komputer, troubleshooting, dan belajar kerja tim profesional di bidang IT.</p>
+  </div>
+</section>
+
+<section id="skills" class="fade">
+  <div class="card">
+    <h2>Skill</h2>
+    <div class="grid">
+      <div>HTML, CSS, JS</div>
+      <div>PHP & MySQL</div>
+      <div>CRUD</div>
+      <div>Jaringan</div>
+      <div>Troubleshooting</div>
+    </div>
+  </div>
+</section>
+
+<section id="projects" class="fade">
+  <div class="card">
+    <h2>Project</h2>
+    <h3>🧾 Aplikasi Kasir</h3>
+    <p>CRUD produk, keranjang, total otomatis.</p>
+
+    <h3>🛒 Mini E-Commerce</h3>
+    <p>Produk, keranjang, checkout.</p>
+
+    <h3>🖥️ CRUD Produk</h3>
+    <p>Tambah, edit, hapus data.</p>
+  </div>
+</section>
+
+<section id="contact" class="fade">
+  <div class="card">
+    <h2>Kontak</h2>
+    <p>Email: anggonopriokusumomanafe@gmail.com</p>
+    <p>HP: 085133440515</p>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Anggono Portfolio</p>
+</footer>
+
+<script>
+  const faders = document.querySelectorAll('.fade');
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if(entry.isIntersecting){
+        entry.target.classList.add('show');
+      }
+    });
+  }, {threshold:0.2});
+
+  faders.forEach(el => observer.observe(el));
+</script>
+
+</body>
+</html>
